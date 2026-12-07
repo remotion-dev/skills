@@ -1,7 +1,7 @@
 ---
 name: remotion-best-practices
 description: Router for all Remotion skills
-version: 4.0.548
+version: 4.0.549
 ---
 
 ## Preserve user changes
@@ -112,7 +112,7 @@ To find and read current Remotion documentation, load [Remotion Docs](./remotion
 
 ## Licensing
 
-For Remotion license information, FAQs, terms, or buying a license, load [Remotion License](./remotion-license/REFERENCE.md).
+For Remotion license information, FAQs, terms, checkout, or project team management, load [Remotion License](./remotion-license/REFERENCE.md).
 
 ## Upgrading
 
